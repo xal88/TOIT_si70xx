@@ -1,6 +1,5 @@
 import binary show BIG_ENDIAN
 import serial
-import serial.protocols.i2c as i2c
 import gpio
 
 /**
@@ -8,7 +7,7 @@ Driver for Si70xx Family and the HTU21D Humidity and Temperature Sensor.
 */
 
 class Si70xx:
-  device_ /i2c.Device
+  device_ /serial.Device
 
   /** The default I2C address for the Si70xx/HTU21D sensor family. */
   static I2C_ADDRESS ::= 0x40
