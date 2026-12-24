@@ -23,7 +23,7 @@ A simple usage example.
 
 ``` toit
 import gpio
-import serial.protocols.i2c as i2c
+import i2c
 import si70xx show *
 import math
 
